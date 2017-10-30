@@ -39,3 +39,7 @@
  	_webView.scrollView.contentInsetAdjustmentBehavior = UIScrollViewContentInsetAdjustmentNever;
  }
 ```
+
+### 8. 为什么库的体积这么大？
+
+因为 BitCode. 详情可以了解一下这里: https://github.com/realm/realm-cocoa/issues/4450
