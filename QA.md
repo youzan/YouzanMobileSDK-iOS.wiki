@@ -1,0 +1,41 @@
+# 常见问题
+
+### 1.iOS使用SDK时，出现支付后不能返回APP
+
+请参考接入指南，配置 app scheme.
+
+### 2.iOS点击`去支付`无法跳转到对应客户端(微信、支付宝)
+
+首先确认用户设备是否安装相应客户端，其次确认 shouldStartLoadWithRequest 里是否拦截微信/支付宝的scheme，最后确认工程是否加了微信/支付宝scheme白名单。
+
+### 3.iOS SDK 是否支持 ATS ?
+
+5.x以上版本全部走https
+
+### 4.iOS SDK 调用注册接口报错 `[__NSDictionaryM addYZObject:forKey:]: unrecognized selector sent to instance xxxxxxxxxxxxxx`
+
+需要在`Other Linker Flags`里加上`-ObjC`。
+
+### 5.登陆后无法进入商品详情页， 总是回跳到登陆界面
+ 	
+1.不要用unsuggest去处理登录，这个类只限于demo使用
+
+2.登录需要你们自行代码实现，按文档操作https://www.youzanyun.com/docs/guide/appsdk/683
+
+### 6.APP里有设置webview的UA，会和有赞的UA冲突吗？
+在设置有赞的UA之前，先设置下APP自己的UA，然后测试是否影响业务流程
+
+1.是否影响有赞的流程，有赞页面能正确请求登陆就不影响有赞流程
+
+2.是否影响APP自身的流程，要自行测试逻辑
+
+### 7. iPhoneX上商品详情页的购买按钮浮起， 如何适配？
+
+可以参考如下代码适配。
+
+```objc
+ if (@available(iOS 11.0, *)
+&& [YZSDeviceUtil currentDevice] == YZSDeviceTypeIPhoneX) {
+ 	_webView.scrollView.contentInsetAdjustmentBehavior = UIScrollViewContentInsetAdjustmentNever;
+ }
+```
