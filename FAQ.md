@@ -50,3 +50,8 @@
 详情可以了解一下这里: https://github.com/realm/realm-cocoa/issues/4450
 
 第二点是为了方便您导入和开发，我们将四种架构的二进制合并在一个文件中。真正打包 ipa 上传 app store 的时候，Xcode 会帮我们去掉不需要的 i386 和 x86_64 架构(模拟器）的二进制。用户真正下载使用您 app 的时候，app store 只会分发对应架构的机型的安装包。
+
+### 9. access_token 过期了怎么办？
+
+access_token 的有效期为 7 天。在有效期内，SDK 会自动延长有效期。当用户超过 7 天没有访问有赞相关的内容，会导致 access_token 过期。
+access_token 过期后，通过监听 `YouzanNotice` 中的 `YouzanNoticeLogin`，前往你的后台服务器获取最新的 access_token 并同步给 YZSDK 即可刷新 access_token 的有效期。
