@@ -1,1 +1,0 @@
-详见[CocoaDoc](http://cocoadocs.org/docsets/YZAppSDK)。
