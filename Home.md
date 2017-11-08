@@ -4,7 +4,8 @@
 
 ## 目录
 
-* [接入指南](接入指南)
+* [接入指南5.x](接入指南5.x)
+* [接入指南6.x](接入指南6.x)
 * [API文档](http://cocoadocs.org/docsets/YZAppSDK)
 * [积分接口文档](积分接口文档)
 * [FAQ](FAQ)
