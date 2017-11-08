@@ -55,3 +55,15 @@
 
 access_token 的有效期为 7 天。在有效期内，SDK 会自动延长有效期。当用户超过 7 天没有访问有赞相关的内容，会导致 access_token 过期。
 access_token 过期后，通过监听 `YouzanNotice` 中的 `YouzanNoticeLogin`，前往你的后台服务器获取最新的 access_token 并同步给 YZSDK 即可刷新 access_token 的有效期。
+
+### 10. Library not loaded
+
+出现了Library not loaded错误怎么办？
+
+```
+**dyld: Library not loaded: @rpath/YZBaseSDK.framework/YZBaseSDK**
+**Reason: image not found**
+```
+1. 检查 embedded binaries 是否已经添加了 YZSDKCore.framework 、YZBaseSDK.framework、YZNativeSDK.framework。
+或者
+2. 使用 Cocoapods 安装 SDK.
