@@ -4,6 +4,7 @@
 
 ## 目录
 
+* [APPSDK 6.x 迁移指南](APPSDK 6.x 迁移指南)
 * [接入指南5.x](接入指南5.x)
 * [接入指南6.x](接入指南6.x)
 * [API文档](http://cocoadocs.org/docsets/YZAppSDK)
