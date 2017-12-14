@@ -67,3 +67,12 @@ access_token 过期后，通过监听 `YouzanNotice` 中的 `YouzanNoticeLogin`�
 1. 检查 embedded binaries 是否已经添加了 YZSDKCore.framework 、YZBaseSDK.framework、YZNativeSDK.framework。
 或者
 2. 使用 Cocoapods 安装 SDK.
+
+### 11. 崩溃日志里看到 WebCore OpenGL ES 相关的内容，怎么解决？
+
+如果在crash收集服务中看到 `gpus_ReturnNotPermittedKillClient` 相关的 crash 报告，这是由于系统的机制引起的，可以参考以下讨论解决：
+
+* https://forums.developer.apple.com/thread/30896
+* https://github.com/mapbox/mapbox-gl-native/issues/1460
+* http://www.jianshu.com/p/1db77065828b
+* https://developer.apple.com/library/content/qa/qa1766/_index.html
