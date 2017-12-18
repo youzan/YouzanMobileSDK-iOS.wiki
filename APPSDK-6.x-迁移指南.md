@@ -97,6 +97,29 @@ YZWebView 的接口和 UIWebView 保持一致，用户只需替换类名即可�
 [self.webView share];
 ```
 
+### 新增接口
+
+YZSDK 新增一个代理接口，需要接入才可启用页面加载加速能力。
+
+```objc
+
+YZSDK.shared.delegate = self;
+
+
+- (void)yzsdk:(YZSDK *)sdk
+needInitToken:(void (^)(NSString * _Nullable))callback
+{
+    // 调用有赞云的初始化Token接口并返回 token. 见：https://www.youzanyun.com/docs/guide/3400/3466
+    // 注意，下面的代码只是做为演示，请不要使用 UnsuggestMethod。
+    [UnsuggestMethod loginWithOpenUid:[UserModel sharedManage].userId
+                      completionBlock:^(NSDictionary *info) {
+                          callback(info[@"access_token"]);
+                      }];
+}
+
+```
+
+
 ## 兼容迁移
 
 请根据[接入指南6.x](接入指南6.x)进行接入即可。原有代码可以继续运行。您可以抽空进行整体迁移。
