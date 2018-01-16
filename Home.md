@@ -7,6 +7,6 @@
 * [APPSDK 6.x 迁移指南](APPSDK-6.x-迁移指南)
 * [接入指南5.x](接入指南5.x)
 * [接入指南6.x](接入指南6.x)
-* [H5 加速指南](H5 加速指南)
+* [H5 加速指南](H5-加速指南)
 * [API文档](http://cocoadocs.org/docsets/YZAppSDK)
 * [FAQ](FAQ)
