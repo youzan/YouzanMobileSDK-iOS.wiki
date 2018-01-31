@@ -77,3 +77,7 @@ access_token 过期后，通过监听 `YouzanNotice` 中的 `YouzanNoticeLogin`�
 * http://www.jianshu.com/p/1db77065828b
 * https://developer.apple.com/library/content/qa/qa1766/_index.html
 * http://www.cocoachina.com/bbs/read.php?tid-1703988.html
+
+### 12. pod 搜索不到最新的 SDK 呀？
+
+那是因为你的电脑本机的 pod repo 没有更新。运行 `pod repo update` 即可。
