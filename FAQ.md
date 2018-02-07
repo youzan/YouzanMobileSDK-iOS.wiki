@@ -81,3 +81,7 @@ access_token 过期后，通过监听 `YouzanNotice` 中的 `YouzanNoticeLogin`�
 ### 12. pod 搜索不到最新的 SDK 呀？
 
 那是因为你的电脑本机的 pod repo 没有更新。运行 `pod repo update` 即可。
+
+### 13. WKWebViewType 调用 goBack 方法会不触发 didFinished 回调， 而是触发 didFailed 回调，怎么解决？
+
+参见：https://stackoverflow.com/questions/13860401/ignoring-nsurlerrordomain-error-999-does-not-work-in-uiwebview
