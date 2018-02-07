@@ -84,4 +84,7 @@ access_token 过期后，通过监听 `YouzanNotice` 中的 `YouzanNoticeLogin`�
 
 ### 13. WKWebViewType 调用 goBack 方法会不触发 didFinished 回调， 而是触发 didFailed 回调，怎么解决？
 
-参见：https://stackoverflow.com/questions/13860401/ignoring-nsurlerrordomain-error-999-does-not-work-in-uiwebview
+参见：
+https://stackoverflow.com/questions/13860401/ignoring-nsurlerrordomain-error-999-does-not-work-in-uiwebview
+http://www.xsffmy.com/p/3d9ba7e6d42f?utm_campaign=maleskine&utm_content=note&utm_medium=seo_notes&utm_source=recommendation
+https://www.jianshu.com/p/cbd866e59db0
