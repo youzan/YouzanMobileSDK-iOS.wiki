@@ -44,12 +44,12 @@
 
 两点原因。
 1. 我们开启了 BitCode. 
-2. 库中的二进制文件包含了 armv7, arm64, i386, x86_64 四种架构。
+2. 库中的二进制文件包含了 armv7, arm64, x86_64 架构。
 
 第一点有助于发往 App Store 的安装包优化和瘦身。但是也导致您下载到的 framework 包大小翻倍。（放心，用户真正安装的时候，包大小是非常小的。）
 详情可以了解一下这里: https://github.com/realm/realm-cocoa/issues/4450
 
-第二点是为了方便您导入和开发，我们将四种架构的二进制合并在一个文件中。真正打包 ipa 上传 app store 的时候，Xcode 会帮我们去掉不需要的 i386 和 x86_64 架构(模拟器）的二进制。用户真正下载使用您 app 的时候，app store 只会分发对应架构的机型的安装包。
+第二点是为了方便您导入和开发，我们将四种架构的二进制合并在一个文件中。真正打包 ipa 上传 app store 的时候，Xcode 会帮我们去掉不需要的 x86_64 架构(模拟器）的二进制。用户真正下载使用您 app 的时候，app store 只会分发对应架构的机型的安装包。
 
 ### 9. access_token 过期了怎么办？
 
@@ -88,3 +88,7 @@ access_token 过期后，通过监听 `YouzanNotice` 中的 `YouzanNoticeLogin`�
 https://stackoverflow.com/questions/13860401/ignoring-nsurlerrordomain-error-999-does-not-work-in-uiwebview
 http://www.xsffmy.com/p/3d9ba7e6d42f?utm_campaign=maleskine&utm_content=note&utm_medium=seo_notes&utm_source=recommendation
 https://www.jianshu.com/p/cbd866e59db0
+
+### 14. Symbol(s) not found for architecture i386?
+
+i386 架构用于 iPhone 5 及以下模拟器。目前的环境中，这类机器已经非常少，如真的有兼容性测试的需要，用真机测试方能更好地保证正确兼容。为了缩小体积，我们的 framework 包不包含 i386 架构支持。 使用 iPhone 5s 及以上的模拟器运行即可。
