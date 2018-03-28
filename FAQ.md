@@ -92,3 +92,20 @@ https://www.jianshu.com/p/cbd866e59db0
 ### 14. Symbol(s) not found for architecture i386?
 
 i386 架构用于 iPhone 5 及以下模拟器。目前的环境中，这类机器已经非常少，如真的有兼容性测试的需要，用真机测试方能更好地保证正确兼容。为了缩小体积，我们的 framework 包不包含 i386 架构支持。 使用 iPhone 5s 及以上的模拟器运行即可。
+
+### 15. 点击分享按钮没有弹出分享。
+
+点击分享按钮后，SDK 会将页面相关信息返回到应用中。应用开发者需要自行实现分享的 UI。
+监听一下消息即可获取分享相关信息：
+
+```
+- (void)webView:(YZWebView *)webView didReceiveNotice:(YZNotice *)notice
+{
+    switch (notice.type) {
+        case YZNoticeTypeShare: // 收到分享的回调数据
+        {
+            [self alertShareData:notice.response];
+            break;
+        }
+}
+```
