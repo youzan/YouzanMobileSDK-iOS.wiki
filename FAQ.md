@@ -109,3 +109,20 @@ i386 架构用于 iPhone 5 及以下模拟器。目前的环境中，这类机�
         }
 }
 ```
+
+### 15. 支持 WKWebView 吗
+
+支持。但 WKWebView 无法享受页面加速能力，建议使用 UIWebView。
+
+```
+/**
+ 初始化并返回一个 YZWebView.
+ 
+ @param type YZWebView 所使用的 WebView 类型。
+ 使用 UIWebView 内核，可以得到首屏加速的能力，推荐使用。
+ 使用 WKWebView 内核，可以享受 WKWebView 的优点，但无法使用首屏加速的能力。
+ 默认为 YZWebViewTypeUIWebView
+ @return 一个 YZWebView 的实例。
+ */
+- (instancetype)initWithWebViewType:(YZWebViewType)type;
+```
