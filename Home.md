@@ -1,7 +1,8 @@
 # 有赞云 AppSDK Wiki
 
 欢迎来到有赞云 AppSDK 的 Wiki，在这里，你可以找到有关 AppSDK 接入的文档。
-关于详细的使用方式，可移步[有赞云官网](https://www.youzanyun.com/docs/guide/appsdk/687)查看。
+
+SDK详细的使用方式，可移步[有赞云官网](https://www.youzanyun.com/docs/guide/appsdk/687)查看。
 
 ## 目录
 
