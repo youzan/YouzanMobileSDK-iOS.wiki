@@ -126,3 +126,7 @@ i386 架构用于 iPhone 5 及以下模拟器。目前的环境中，这类机�
  */
 - (instancetype)initWithWebViewType:(YZWebViewType)type;
 ```
+
+### 16. 上传到 AppStore 的过程中出问题了？
+
+见 https://github.com/youzan/YouzanMobileSDK-iOS/wiki/%E6%8E%A5%E5%85%A5%E6%8C%87%E5%8D%976.x
