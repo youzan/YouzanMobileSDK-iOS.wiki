@@ -64,7 +64,7 @@ access_token 过期后，通过监听 `YouzanNotice` 中的 `YouzanNoticeLogin`�
 **dyld: Library not loaded: @rpath/YZBaseSDK.framework/YZBaseSDK**
 **Reason: image not found**
 ```
-1. 检查 embedded binaries 是否已经添加了 YZSDKCore.framework 、YZBaseSDK.framework、YZNativeSDK.framework。
+1. 检查 embedded binaries 是否已经添加了 YZSDKCore.framework 、YZBaseSDK.framework
 或者
 2. 使用 Cocoapods 安装 SDK.
 
