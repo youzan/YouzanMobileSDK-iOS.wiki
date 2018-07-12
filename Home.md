@@ -11,5 +11,6 @@ SDK详细的使用方式，可移步[有赞云官网](https://www.youzanyun.com/
 * [接入指南6.x](接入指南6.x)
 * [H5 加速指南](H5-加速指南)
 * [IM 接入指南](IM-接入指南)
+* [YZNotice 详解](YZNotice-详解)
 * [API文档](http://cocoadocs.org/docsets/YZAppSDK)
 * [FAQ](FAQ)
