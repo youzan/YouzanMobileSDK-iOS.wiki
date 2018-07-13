@@ -7,58 +7,174 @@ YZNotice 是 AppSDK 提供给商家的一种事件通知，用来告知特定事
 目前所提供的类型如下：
 
 ### YZNoticeTypeLogin
- 登录通知
 
-response
+> 登录通知
+
+ 收到该通知时代表需要登陆，请调用[有赞云登陆态接口](https://www.youzanyun.com/docs/guide/3400/3466)进行登陆，并将返回值通过 SDK 的接口设置给 YZSDK。
+
+### YZNoticeTypeShare
+
+> 接收到分享结果的通知
+
+回调数据：
+
+```json
+{
+  "img_url" : "https:\/\/img.yzcdn.cn\/upload_files\/2018\/05\/22\/FrDnpHsNrKRZZL8PtVdWt6WHs0d-.png!200x200.jpg",
+  "title" : "AppSDK测试-勿动勿删",
+  "desc" : "AppSDK测试-勿动勿删 ¥0.01 会员折扣 0.01 运费: ¥0.00~3.00 剩余: 973 销量: 25 全程护航，请放心购买 Qi码是家馆子 线",
+  "link" : "https:\/\/shop255245.youzan.com\/v2\/goods\/3ewlegud0qcjp?step=2"
+}
 ```
 
-```
+说明
 
-### YZNoticeTypeShare, // 接收到分享请求的结果回调
-### YZNoticeTypeReady, // Web页面已准备好，分享接口可用。
+| 字段 | 说明 |
+| --- | --- |
+| img_url| 图片链接 |
+| title | 标题 |
+| desc | 描述 |
+| link | 页面链接 |
+
+
+### YZNoticeTypeReady
+> Web页面已准备好，分享接口可用。
 
 ### YZNoticeTypeAddToCart
- // 添加购物车
-```
+> 商品被添加到购物车时的通知
+
+```JSON
 {
-    alias = 3ewlegud0qcjp;
-    "goods_cover" = "https://img.yzcdn.cn/upload_files/2018/05/22/FrDnpHsNrKRZZL8PtVdWt6WHs0d-.png?imageView2/2/w/100/h/100/q/75/format/png";
-    "item_id" = 418975152;
-    num = 1;
-    "pay_price" = 1;
-    "sku_id" = 36200306;
-    title = "AppSDK\U6d4b\U8bd5-\U52ff\U52a8\U52ff\U5220";
+  "sku_id" : "36200306",
+  "alias" : "3ewlegud0qcjp",
+  "pay_price" : "1",
+  "title" : "AppSDK测试-勿动勿删",
+  "num" : "1",
+  "goods_cover" : "https:\/\/img.yzcdn.cn\/upload_files\/2018\/05\/22\/FrDnpHsNrKRZZL8PtVdWt6WHs0d-.png?imageView2\/2\/w\/100\/h\/100\/q\/75\/format\/png",
+  "item_id" : "418975152"
 }
 ```
+
+说明
+
+| 字段 | 说明 |
+| --- | --- |
+| sku_id | sku 的id |
+| alias | 商品别名 |
+| pay_price | 商品价格，单位为分 |
+| title | 商品标题 |
+| num | 商品数量 |
+| goods_cover | 商品大图 url |
+| item_id | 商品 id |
+| title | 商品标题 |
 
 ### YZNoticeTypeBuyNow
-// 立即购买
-```
+> 用户点击立即购买时的通知
+
+```JSON
 {
-    alias = 3ewlegud0qcjp;
-    "goods_cover" = "https://img.yzcdn.cn/upload_files/2018/05/22/FrDnpHsNrKRZZL8PtVdWt6WHs0d-.png?imageView2/2/w/100/h/100/q/75/format/png";
-    "item_id" = 418975152;
-    num = 1;
-    "pay_price" = 1;
-    "sku_id" = 36200306;
-    title = "AppSDK\U6d4b\U8bd5-\U52ff\U52a8\U52ff\U5220";
+  "sku_id" : "36200306",
+  "alias" : "3ewlegud0qcjp",
+  "pay_price" : "1",
+  "title" : "AppSDK测试-勿动勿删",
+  "num" : "1",
+  "goods_cover" : "https:\/\/img.yzcdn.cn\/upload_files\/2018\/05\/22\/FrDnpHsNrKRZZL8PtVdWt6WHs0d-.png?imageView2\/2\/w\/100\/h\/100\/q\/75\/format\/png",
+  "item_id" : "418975152"
 }
 ```
 
+| 字段 | 说明 |
+| --- | --- |
+| sku_id | sku 的id |
+| alias | 商品别名 |
+| pay_price | 商品价格，单位为分 |
+| title | 商品标题 |
+| num | 商品数量 |
+| goods_cover | 商品大图 url |
+| item_id | 商品 id |
+| title | 商品标题 |
+
 ### YZNoticeTypeAddUp
-     // 点击结算时回调
-```
+
+> 在购物车中点击结算时通知
+
+回调数据：
+
+```JSON
 {
-    goodsList = "[{\"item_id\":424118372,\"sku_id\":36228450,\"alias\":\"2fmnp7iepzo6t\",\"title\":\"\U9752\U67e0\U6d4b\U8bd5\",\"num\":1,\"pay_price\":30,\"selected\":true},{\"item_id\":421736048,\"sku_id\":36197022,\"alias\":\"2xlbwimcwfr39\",\"title\":\"\U3010\U53f2\U4e0a\U6700\U5f3a\U706d\U87d1\U795e\U5668\U3011\U65e5\U672c \U5b89\U901f\U5c0f\U9ed1\U5e3d\U73af\U4fdd\U65e0\U6bd2\U706d\U87d1\U8782\U836f12\U679a \U5bb6\U7528\U5f3a\U6548\U706d\U87d1\U8782\U73af\U4fdd\U65e0\U6bd2\U65e0\U5473\",\"num\":1,\"pay_price\":14800,\"selected\":true},{\"item_id\":418975152,\"sku_id\":36200306,\"alias\":\"3ewlegud0qcjp\",\"title\":\"AppSDK\U6d4b\U8bd5-\U52ff\U52a8\U52ff\U5220\",\"num\":2,\"pay_price\":1,\"selected\":true}]";
+    "goodsList": "" //value 是 json string
 }
 ```
+
+json string 内的数据如下：
+
+```json
+[
+    {
+        "item_id":421736048,
+        "sku_id":36197022,
+        "alias":"2xlbwimcwfr39",
+        "title":"【史上最强灭蟑神器】日本 安速小黑帽环保无毒灭蟑螂药12枚 家用强效灭蟑螂环保无毒无味",
+        "num":1,
+        "pay_price":14800,
+        "selected":true
+    },
+    {
+        "item_id":418975152,
+        "sku_id":36200306,
+        "alias":"3ewlegud0qcjp",
+        "title":"AppSDK测试-勿动勿删",
+        "num":3,
+        "pay_price":1,
+        "selected":true
+    }
+]
+```
+
+| 字段 | 说明 |
+| --- | --- |
+| sku_id | sku 的id |
+| item_id | 商品 id |
+| alias | 商品别名 |
+| pay_price | 商品价格，单位为分 |
+| title | 商品标题 |
+| num | 商品数量 |
+| selected | 是否勾选 |
+
+
 ### YZNoticeTypePaymentFinished 
-// 付款完成时，回调
-```
+
+> 付款完成时，进入支付结果页时回调
+
+```json
 {
-    "pay_type" = 0;
-    status = 1;
-    tid = E20180712171142040900001;
+    "pay_type": 0,
+    "status": 1,
+    "tid": "E20180712171142040900001"
 }
 ```
-### YZNoticeTypeOther = 0, // 其他通知，用户无需关心
+
+| 字段 | 说明 |
+| --- | --- |
+| pay_type | 支付类型，枚举值见下方 |
+| status | 支付状态，枚举值见下方。注意：由于支付结果回调机制，目前只有成功的时候才会有回调。 |
+| tid | 订单编号。可以通过有赞云上的开放接口查询订单相关信息。 |
+
+| pay_type 枚举值 | 说明 |
+| --- | --- |
+| 0 | 其他 |
+| 1  | 微信支付 |
+| 2 | 支付宝支付 |
+| 3 | 储蓄卡支付 |
+| 4 | 信用卡支付 |
+| 5 | 储值支付（E卡 礼品卡 储值卡等） |
+| 6 | 他人代付 |
+
+| status 枚举值 | 说明 |
+| --- | --- |
+| 0 | 支付失败 |
+| 1  | 支付成功 |
+
+### YZNoticeTypeOther = 0
+> 其他通知，用户无需关心
+
