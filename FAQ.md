@@ -130,3 +130,17 @@ i386 架构用于 iPhone 5 及以下模拟器。目前的环境中，这类机�
 ### 16. 上传到 AppStore 的过程中出问题了？
 
 见 https://github.com/youzan/YouzanMobileSDK-iOS/wiki/%E6%8E%A5%E5%85%A5%E6%8C%87%E5%8D%976.x
+
+### 17. 如何获取页面的标题：
+
+可以通过 js 获取 document.title
+
+```objctive-c
+- (void)webViewDidFinishLoad:(id<YZWebView>)webView {
+    [webView evaluateJavaScript:@"document.title"
+              completionHandler:^(id  _Nullable response, NSError * _Nullable error) {
+                  self.navigationItem.title = response;
+                  NSLog(@"TITLELLL: %@",response);
+              }];
+}
+```
