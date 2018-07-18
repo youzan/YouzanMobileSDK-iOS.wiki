@@ -17,7 +17,10 @@
 
 ### 四、接入
 
-详细的接入指南请查看 Wiki : [https://github.com/youzan/YouzanMobileSDK-iOS/wiki/](https://github.com/youzan/YouzanMobileSDK-iOS/wiki/)
+详细的接入指南请查看:
+
+* [5.x版本接入指南](https://github.com/youzan/YouzanMobileSDK-iOS/wiki/接入指南5.x)
+* [6.x版本接入指南](https://github.com/youzan/YouzanMobileSDK-iOS/wiki/接入指南6.x)
 
 ### 五、使用
 
