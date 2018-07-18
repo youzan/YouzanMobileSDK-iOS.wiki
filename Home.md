@@ -6,7 +6,6 @@ SDK详细的使用方式，可移步[有赞云官网](https://www.youzanyun.com/
 
 ## 目录
 
-* [简介](简介)
 * [快速接入](快速接入)
 * [AppSDK 使用指南](AppSDK-使用指南)
 * [APPSDK 6.x 迁移指南](APPSDK-6.x-迁移指南)
