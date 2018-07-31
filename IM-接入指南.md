@@ -1,14 +1,22 @@
-> IM消息通知相关功能正在公测中，公测期间免费，如有需求，可联系微信：youzanmin
-
 在新版本中我们提供了消息长连接方案，解决了以往客户退出聊天咨询 H5 页面后无法及时收到消息问题。效果如下：
 
 ![](http://7xt7s8.com2.z0.glb.clouddn.com/IM.gif)
 
-实现上述效果只需三步操作：
+实现上述效果只需四步步操作：
 
+* 开启长连接功能
 * 实现长连接代理
 * 跳转聊天咨询 H5 页面
 * 展示未读数
+
+## 开启长连接功能
+
+在初始化 APP SDK 时，设置 `enableSocket ` 属性为 YES，则开启了长连接功能；NO 为关闭。
+
+```objective-c
+YZConfig *config = [YZConfig new];
+config.enableSocket = YES;
+```
 
 ## 实现长连接代理
 
