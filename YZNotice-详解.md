@@ -20,6 +20,7 @@ YZNotice 是 AppSDK 提供给商家的一种事件通知，用来告知特定事
 
 ```json
 {
+  "imgurl" : "https:\/\/img.yzcdn.cn\/upload_files\/2018\/05\/22\/FrDnpHsNrKRZZL8PtVdWt6WHs0d-.png!200x200.jpg",
   "img_url" : "https:\/\/img.yzcdn.cn\/upload_files\/2018\/05\/22\/FrDnpHsNrKRZZL8PtVdWt6WHs0d-.png!200x200.jpg",
   "title" : "AppSDK测试-勿动勿删",
   "desc" : "AppSDK测试-勿动勿删 ¥0.01 会员折扣 0.01 运费: ¥0.00~3.00 剩余: 973 销量: 25 全程护航，请放心购买 Qi码是家馆子 线",
@@ -32,6 +33,7 @@ YZNotice 是 AppSDK 提供给商家的一种事件通知，用来告知特定事
 | 字段 | 说明 |
 | --- | --- |
 | img_url| 图片链接 |
+| imgurl | 图片链接（为了兼容老版本微页面，新增imgurl字段，内容与img_url保持一致）|
 | title | 标题 |
 | desc | 描述 |
 | link | 页面链接 |
