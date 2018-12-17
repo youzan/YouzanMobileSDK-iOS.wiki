@@ -31,14 +31,7 @@
 
 ### 7. iPhoneX上商品详情页的购买按钮浮起， 如何适配？
 
-可以参考如下代码适配。
-
-```objc
- if (@available(iOS 11.0, *)
-&& [YZSDeviceUtil currentDevice] == YZSDeviceTypeIPhoneX) {
- 	_webView.scrollView.contentInsetAdjustmentBehavior = UIScrollViewContentInsetAdjustmentNever;
- }
-```
+包含YZWebView的整体页面做好SafeArea适配即可。
 
 ### 8. 为什么库的体积这么大？
 
