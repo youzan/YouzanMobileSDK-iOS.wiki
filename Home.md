@@ -14,4 +14,5 @@ SDK详细的使用方式，可移步[有赞云官网](https://www.youzanyun.com/
 * [跳转聊天咨询H5页面](跳转聊天咨询H5页面)
 * [YZNotice 详解](YZNotice-详解)
 * [API文档](http://cocoadocs.org/docsets/YZAppSDK)
+* [更新日志](更新日志)
 * [FAQ](FAQ)
