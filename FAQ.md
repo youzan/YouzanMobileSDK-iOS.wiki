@@ -33,6 +33,7 @@
 
 包含YZWebView的整体页面做好SafeArea适配即可，示例代码如下：
 ```objc
+CGRect originFrame = self.webView.frame;
 if (@available(iOS 11.0, *)) {
     CGFloat bottom = [[[[UIApplication sharedApplication] delegate] window] safeAreaInsets].bottom;
     if (bottom > 0) {
