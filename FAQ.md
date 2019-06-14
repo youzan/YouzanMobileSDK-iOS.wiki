@@ -35,11 +35,11 @@
 ```objc
 if (@available(iOS 11.0, *)) {
     CGFloat bottom = [[[[UIApplication sharedApplication] delegate] window] safeAreaInsets].bottom;
-        if (bottom > 0) {
-            // iPhone X Series
-            self.webView.frame = CGRectMake(originFrame.origin.x, originFrame.origin.y, originFrame.size.width, originFrame.size.height - bottom);
-        }
+    if (bottom > 0) {
+        // iPhone X Series
+        self.webView.frame = CGRectMake(originFrame.origin.x, originFrame.origin.y, originFrame.size.width, originFrame.size.height - bottom);
     }
+}
 ```
 
 ### 8. 为什么库的体积这么大？
