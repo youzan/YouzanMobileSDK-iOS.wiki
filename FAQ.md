@@ -31,7 +31,16 @@
 
 ### 7. iPhoneX上商品详情页的购买按钮浮起， 如何适配？
 
-包含YZWebView的整体页面做好SafeArea适配即可。
+包含YZWebView的整体页面做好SafeArea适配即可，示例代码如下：
+```objc
+if (@available(iOS 11.0, *)) {
+    CGFloat bottom = [[[[UIApplication sharedApplication] delegate] window] safeAreaInsets].bottom;
+        if (bottom > 0) {
+            // iPhone X Series
+            self.webView.frame = CGRectMake(originFrame.origin.x, originFrame.origin.y, originFrame.size.width, originFrame.size.height - bottom);
+        }
+    }
+```
 
 ### 8. 为什么库的体积这么大？
 
