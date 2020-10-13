@@ -113,11 +113,11 @@ i386 架构用于 iPhone 5 及以下模拟器。目前的环境中，这类机�
 }
 ```
 
-### 15. 上传到 AppStore 的过程中出问题了？
+### 16. 上传到 AppStore 的过程中出问题了？
 
 见 https://github.com/youzan/YouzanMobileSDK-iOS/wiki/%E6%8E%A5%E5%85%A5%E6%8C%87%E5%8D%976.x
 
-### 16. 如何获取页面的标题：
+### 17. 如何获取页面的标题：
 
 可以通过 js 获取 document.title
 
@@ -131,7 +131,7 @@ i386 架构用于 iPhone 5 及以下模拟器。目前的环境中，这类机�
 }
 ```
 
-### 17. 分期支付等业务获取相册图片或者视频拍摄闪退注意事项
+### 18. 分期支付等业务获取相册图片或者视频拍摄闪退注意事项
 iOS系统默认支持H5 <input> 标签拍照、拍视频或者选取照片或视频，但是需要在宿主App中注意对应权限点说明的文案设置，否则会出现闪退。
 - 相册 NSPhotoLibraryUsageDescription
 - 相机 NSCameraUsageDescription   
