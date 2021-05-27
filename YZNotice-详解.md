@@ -177,6 +177,31 @@ json string 内的数据如下：
 | 0 | 支付失败 |
 | 1  | 支付成功 |
 
+### YZNoticeTypeAuthorizationSucceed
+
+> 用户操作一键授权成功
+    
+### YZNoticeTypeAuthorizationFailed
+
+> 用户操作一键授权失败，response 中获取一键授权失败的 code 及 msg
+
+示例代码：
+```
+case YZNoticeTypeAuthorizationFailed: {
+    id response = notice.response;
+    if (!response || ![response isKindOfClass:[NSDictionary class]]) {
+        return;
+    }
+    NSDictionary *dict = (NSDictionary *)response;
+    id message = [dict valueForKey:@"msg"];
+    if (message && [message isKindOfClass:[NSString class]]) {
+        NSString *msg = (NSString *)message;
+        NSLog(@"授权失败====================> %@", msg);
+    }
+    break;
+}
+```
+
 ### YZNoticeTypeOther = 0
 > 其他通知，用户无需关心
 
