@@ -201,6 +201,12 @@ case YZNoticeTypeAuthorizationFailed: {
     break;
 }
 ```
+| code 错误码 | 说明 |
+| --- | --- |
+| 1001 | 当前App不支持授权 |
+| 1002 | 未开启手机号授权 |
+| 1003 | 未找到手机号 |
+| 1004 | 点击授权失败 |
 
 ### YZNoticeTypeOther = 0
 > 其他通知，用户无需关心
