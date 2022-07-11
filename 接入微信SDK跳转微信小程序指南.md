@@ -5,9 +5,20 @@
 ## 初始化配置
 在初始化SDK时，需要选择配置是否已接入微信Open SDK，配置为YES时会通过微信Open SDK的方式进行跳转和回跳，配置为NO则通过原有URL Scheme的方式跳转，默认为NO。
 ![image](https://user-images.githubusercontent.com/11512005/178186733-21c9fbab-4d98-4487-8374-d14aa3b34315.png)
+示例代码如下：
+```objc
+- (void)setupAppSDK {
+    YZConfig *config = [[YZConfig alloc] initWithClientId:CLIENT_ID andAppKey:APP_KEY];
+    /// 其他属性配置
+    config.useWechatSDK = YES;
+    
+    [YZSDK.shared initializeSDKWithConfig:config];
+    YZSDK.shared.delegate = self;
+}
+```
 
 ### 处理SDK跳转微信小程序事件
-在上述已配置通过微信Open SDK接入的方式下，用户在H5下单支付页面选择微信支付后，SDK会通过代理方法中 YZNotice 的 YZGoToWechatMiniProgram 事件告知到开发者需要进行微信小程序的跳转，并且在response参数里携带对应跳转参数，示例代码如下：
+在上述已配置通过微信Open SDK接入的方式下，用户在H5下单支付页面选择微信支付后，SDK会通过代理方法中 YZNotice 的 YZGoToWechatMiniProgram 事件告知到开发者需要进行微信小程序的跳转。示例代码如下：
 ```objc
 #import "WXApi.h"
 
