@@ -9,7 +9,7 @@
 ```objc
 - (void)setupAppSDK {
     YZConfig *config = [[YZConfig alloc] initWithClientId:CLIENT_ID andAppKey:APP_KEY];
-    /// 其他属性配置
+    /// config.xxx = xxx; 此处示例代码忽略其他属性赋值
     config.useWechatSDK = YES;
     
     [YZSDK.shared initializeSDKWithConfig:config];
