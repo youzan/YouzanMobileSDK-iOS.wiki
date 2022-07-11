@@ -1,8 +1,9 @@
 ## 前置条件
-用户需前置接入微信Open SDK。
+1. 用户需前置接入微信Open SDK
+2. App开店SDK版本大于等于 7.1.19
 
 ## 初始化配置
-在初始化SDK时，需要选择配置是否已接入微信Open SDK，配置为YES时会通过微信Open SDK的方式进行跳转和回跳，配置为NO则通过 URL Scheme的方式跳转，默认为NO。
+在初始化SDK时，需要选择配置是否已接入微信Open SDK，配置为YES时会通过微信Open SDK的方式进行跳转和回跳，配置为NO则通过原有URL Scheme的方式跳转，默认为NO。
 ![image](https://user-images.githubusercontent.com/11512005/178186733-21c9fbab-4d98-4487-8374-d14aa3b34315.png)
 
 ### 处理SDK跳转微信小程序事件
