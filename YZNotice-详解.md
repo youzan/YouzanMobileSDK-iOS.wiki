@@ -208,6 +208,14 @@ case YZNoticeTypeAuthorizationFailed: {
 | 1003 | 未找到手机号 |
 | 1004 | 点击授权失败 |
 
+### YZNoticeTypeAccountCancellationSucceed
+
+> 有赞账户注销成功
+    
+### YZNoticeTypeAccountCancellationFailed
+
+> 有赞账户注销失败
+
 ### YZNoticeTypeOther = 0
 > 其他通知，用户无需关心
 
