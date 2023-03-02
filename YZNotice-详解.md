@@ -216,6 +216,24 @@ case YZNoticeTypeAuthorizationFailed: {
 
 > 有赞账户注销失败
 
+### YZNoticeCustomAction
+
+> 有赞自定义事件
+
+示例代码：
+```
+- (void)webView:(YZWebView *)webView didReceiveNotice:(YZNotice *)notice {
+  switch (notice.type) {
+    case YZNoticeCustomAction:
+      {
+          NSLog(@"自定义事件----- %@", notice.response);
+          break;
+      }
+  }
+}
+```
+
 ### YZNoticeTypeOther = 0
+
 > 其他通知，用户无需关心
 
