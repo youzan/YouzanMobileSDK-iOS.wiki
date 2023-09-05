@@ -236,6 +236,25 @@ case YZNoticeTypeAuthorizationFailed: {
 
 > 订单创建后回调
 
+```JSON
+{
+  "orderNo": "E20230828190226044400013", // 订单号
+  "orderFinalPrice": "0.00", // 订单最终支付金额
+  "goodsList": [ // 商品列表
+    {
+      "goodsId": 970129100, // 商品ID
+      "itemId": 100000, // 商品级 itemId
+      "alias": "26yz19d3tvesy", // 商品别名
+      "skuId": 37345205, // SKU ID
+      "title": "尼莫的0.01商品（勿动勿动勿动勿动勿动勿动勿动勿动🙏🏻）", // 商品名称
+      "num": 1, // 商品数量
+      "isPresent": false, // 是否为赠品
+      "goodsType": "normal" // 商品类型 normal = 实物商品; virtual = 普通虚拟商品; ecard = 电子卡券商品
+    }
+  ]
+}
+```
+
 ### YZNoticeTypeOther = 0
 
 > 其他通知，用户无需关心
