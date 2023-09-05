@@ -232,8 +232,10 @@ case YZNoticeTypeAuthorizationFailed: {
   }
 }
 ```
+### YZNoticeTypeAfterCreateOrder
+
+> 订单创建后回调
 
 ### YZNoticeTypeOther = 0
 
 > 其他通知，用户无需关心
-
